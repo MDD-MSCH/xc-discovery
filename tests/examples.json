@@ -1,0 +1,82 @@
+{
+  "pricing": {
+    "ok": true,
+    "network": "mainnet",
+    "blockchain": "solana",
+    "atomicUnit": "lamports",
+    "serviceFeeBps": 300
+  },
+  "usage": {
+    "ok": true,
+    "network": "mainnet",
+    "anonymousDiscoveryLimit": 2,
+    "verifiedDiscoveryLimit": 5,
+    "discoveryCooldownSeconds": 60
+  },
+  "health": {
+    "ok": true,
+    "network": "mainnet",
+    "blockchain": "solana",
+    "durableStore": "ready",
+    "recoveryLedger": "ready"
+  },
+  "capabilities": {
+    "ok": true,
+    "network": "mainnet",
+    "blockchain": "solana",
+    "categories": [
+      {
+        "operation": "close_account",
+        "available": true
+      },
+      {
+        "operation": "excess_rent",
+        "available": true
+      },
+      {
+        "operation": null,
+        "available": false
+      }
+    ]
+  },
+  "discoveries": {
+    "ok": true,
+    "network": "mainnet",
+    "blockchain": "solana",
+    "wallet": "Dr8J13qoNdwNKH9cATwrG4Wyy6k3UnJQ8pgMQp6BSUZP",
+    "authorization": "read_only",
+    "nftDiscovery": false,
+    "accounts": [
+      {
+        "account": "CFea3zCs8DN8ZJy6puLRA8A7JokmN3fNc6xYWKjbzCtN",
+        "eligible": true,
+        "restriction": null,
+        "operation": "close_account",
+        "tokenAmount": "0",
+        "lamports": "2039280",
+        "recoverableLamports": "2039280",
+        "rentExemptMinimum": "2039280"
+      }
+    ]
+  },
+  "ineligible": {
+    "ok": true,
+    "network": "mainnet",
+    "blockchain": "solana",
+    "wallet": "Dr8J13qoNdwNKH9cATwrG4Wyy6k3UnJQ8pgMQp6BSUZP",
+    "authorization": "read_only",
+    "nftDiscovery": false,
+    "accounts": [
+      {
+        "account": "CFea3zCs8DN8ZJy6puLRA8A7JokmN3fNc6xYWKjbzCtN",
+        "eligible": false,
+        "restriction": "Account is not recoverable.",
+        "operation": null,
+        "tokenAmount": "1",
+        "lamports": "2039280",
+        "recoverableLamports": "0",
+        "rentExemptMinimum": null
+      }
+    ]
+  }
+}

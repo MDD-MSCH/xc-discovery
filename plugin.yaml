@@ -1,0 +1,5 @@
+name: xc-discovery
+version: "0.2.1"
+description: "Estimate recoverable Solana account rent with X COLLECTOR. Includes the solana-rent-recovery skill and /xc-scan for the local CLI."
+author: Golden Hour Labs
+requires_hermes: ">=1.0.7"
